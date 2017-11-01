@@ -64,8 +64,3 @@ source ~/.bashrc
 
 ## 2.13 test
 roscore 
-***
-
-***
-
-***
