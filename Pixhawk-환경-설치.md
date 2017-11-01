@@ -64,3 +64,11 @@ source ~/.bashrc
 
 ## 2.13 Test
 roscore  
+
+# 3. Install Qtcreator
+
+## 3.1 Install  
+sudo apt-get install qtcreator  
+
+## 3.2 Execute
+qtcreator
