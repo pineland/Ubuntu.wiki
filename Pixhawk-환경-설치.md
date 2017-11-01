@@ -10,12 +10,12 @@
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
  
 ## 2.2 Setup your key
-### sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net --recv-key 0xB01FA116
+sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net --recv-key 0xB01FA116
 
 ## 2.3 Installation
-### sudo apt-get update
-### sudo apt-get upgrade
-### sudo apt-get install ros-kinetic-desktop-full 
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install ros-kinetic-desktop-full 
 
   2.4 Initialize rosdep
       sudo rosdep init
