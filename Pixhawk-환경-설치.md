@@ -72,3 +72,11 @@ sudo apt-get install qtcreator
 
 ## 3.2 Execute
 qtcreator
+
+# 4. Test ROS kinetic
+## 4.1 open a new terminal
+roscore
+## 4.2 open a new terminal 
+rosrun turtlesim turtlesim_node
+## 4.3 open a new terminal
+rosrun turtlesim turtle_teleop_key
