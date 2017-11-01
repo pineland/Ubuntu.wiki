@@ -64,30 +64,3 @@ source ~/.bashrc
 
 ## 2.13 test
 roscore  
-
-<result>
-... logging to /home/pineland/.ros/log/4f87d8b4-bf11-11e7-94db-104a7d023ef1/roslaunch-pineland-14ZD950-GX5WK-547.log  
-Checking log directory for disk usage. This may take awhile.  
-Press Ctrl-C to interrupt  
-Done checking log file disk usage. Usage is <1GB.  
-  
-started roslaunch server http://pineland-14ZD950-GX5WK:43457/  
-ros_comm version 1.12.7  
-  
-  
-SUMMARY  
-========  
-  
-PARAMETERS  
- * /rosdistro: kinetic  
- * /rosversion: 1.12.7  
-  
-NODES  
-  
-auto-starting new master  
-process[master]: started with pid [559]  
-ROS_MASTER_URI=http://pineland-14ZD950-GX5WK:11311/  
-  
-setting /run_id to 4f87d8b4-bf11-11e7-94db-104a7d023ef1  
-process[rosout-1]: started with pid [572]  
-started core service [/rosout]  
