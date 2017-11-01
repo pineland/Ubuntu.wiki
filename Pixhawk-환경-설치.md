@@ -1,6 +1,6 @@
-#1. Ubuntu 16.04를 설치
+# 1. Ubuntu 16.04를 설치
 
-#2. Ubuntu에 ROS kinetic 설치
+# 2. Ubuntu에 ROS kinetic 설치
 
   * 주요 참고사이트
     - DCU Labs 자료실의 ROS indego 설치(http://www.modulabs.co.kr/board_GDCH80/1562)
