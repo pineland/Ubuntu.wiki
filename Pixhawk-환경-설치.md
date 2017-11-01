@@ -6,16 +6,16 @@
     - DCU Labs 자료실의 ROS indego 설치(http://www.modulabs.co.kr/board_GDCH80/1562)
     - Dronecode Toolchain Installation > Ubuntu/Debian Linux > ROS/Gazebo
 
-##2.1 Setup your sources.list
+## 2.1 Setup your sources.list
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
  
-##2.2 Setup your key
-###sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net --recv-key 0xB01FA116
+## 2.2 Setup your key
+### sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net --recv-key 0xB01FA116
 
-##2.3 Installation
-###sudo apt-get update
-###sudo apt-get upgrade
-###sudo apt-get install ros-kinetic-desktop-full 
+## 2.3 Installation
+### sudo apt-get update
+### sudo apt-get upgrade
+### sudo apt-get install ros-kinetic-desktop-full 
 
   2.4 Initialize rosdep
       sudo rosdep init
