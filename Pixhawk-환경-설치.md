@@ -62,5 +62,5 @@ catkin build
 echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc  
 source ~/.bashrc
 
-## 2.13 test
+## 2.13 Test
 roscore  
