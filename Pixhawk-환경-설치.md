@@ -44,13 +44,13 @@ sudo apt-get install ros-kinetic-desktop-full
 
 ## 2.10 Build MAVROS
 
-## 2.10.1 Get source (upstream - released)
+### 2.10.1 Get source (upstream - released)
 rosinstall_generator --upstream mavros | tee /tmp/mavros.rosinstall
 
-## 2.10.2 Get latest released mavlink package
+### 2.10.2 Get latest released mavlink package
 rosinstall_generator mavlink | tee -a /tmp/mavros.rosinstall
 
-## 2.10.3 Setup workspace & install deps
+### 2.10.3 Setup workspace & install deps
 wstool merge -t src /tmp/mavros.rosinstall  
 wstool update -t src  
 rosdep install --from-paths src --ignore-src --rosdistro kinetic -y  
