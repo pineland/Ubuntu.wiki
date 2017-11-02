@@ -80,3 +80,8 @@ roscore
 rosrun turtlesim turtlesim_node
 ## 4.3 open a new terminal
 rosrun turtlesim turtle_teleop_key
+
+# 5. Install Gazebo  
+; already installed by ROS
+
+
