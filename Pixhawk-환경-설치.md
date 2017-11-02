@@ -84,7 +84,19 @@ rosrun turtlesim turtle_teleop_key
 # 5. Install Gazebo  
 ; already installed by ROS
 
-# 6. Install PX Firmware
+# 6. Install Common dependencies  
+sudo add-apt-repository ppa:george-edison55/cmake-3.x -y  
+sudo apt-get update -y  
+sudo apt-get install python-argparse git git-core wget zip python-empy qtcreator cmake build-essential genromfs -y  
+echo 'required python packages'  
+sudo apt-get install python-dev -y  
+sudo apt-get install python-pip -y  
+sudo -H pip install pandas jinja2  
+pip install pyserial  
+echo 'optional python tools'  
+pip install pyulog  
+
+# 7. Install PX Firmware
 mkdir -p ~/src  
 cd ~/src  
 git clone https://github.com/PX4/Firmware.git  
