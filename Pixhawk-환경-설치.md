@@ -89,3 +89,4 @@ mkdir -p ~/src
 cd ~/src  
 git clone https://github.com/PX4/Firmware.git  
 cd Firmware  
+git submodule update --init --recursive  
