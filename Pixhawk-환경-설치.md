@@ -97,8 +97,12 @@ echo 'optional python tools'
 pip install pyulog  
 
 # 7. Install PX Firmware
+## 7.1 Install  
 mkdir -p ~/src  
 cd ~/src  
 git clone https://github.com/PX4/Firmware.git  
 cd Firmware  
 git submodule update --init --recursive  
+## 7.2 Test  
+cd ~/src/Firmware  
+make posix_sitl_default gazebo  
