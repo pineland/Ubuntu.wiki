@@ -84,4 +84,8 @@ rosrun turtlesim turtle_teleop_key
 # 5. Install Gazebo  
 ; already installed by ROS
 
-
+# 6. Install PX Firmware
+mkdir -p ~/src  
+cd ~/src  
+git clone https://github.com/PX4/Firmware.git  
+cd Firmware  
