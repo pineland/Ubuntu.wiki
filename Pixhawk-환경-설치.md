@@ -96,13 +96,28 @@ pip install pyserial
 echo 'optional python tools'  
 pip install pyulog  
 
-# 7. Install PX Firmware
-## 7.1 Install  
+# 7. Build MAVROS
+## 7.1 Get source (upstream - released)  
+rosinstall_generator --upstream mavros | tee /tmp/mavros.rosinstall  
+## 7.2 Get latest released mavlink package  
+rosinstall_generator mavlink | tee -a /tmp/mavros.rosinstall  
+## 7.3 Setup workspace & install deps  
+wstool merge -t src /tmp/mavros.rosinstall  
+wstool update -t src  
+sudo rosdep install --from-paths src --ignore-src --rosdistro kinetic -y  
+## 7.4 Build!  
+catkin build  
+## 7.5 Re-source environment to reflect new packages/build environment  
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc  
+source ~/.bashrc  
+
+# 8. Install PX Firmware
+## 8.1 Install  
 mkdir -p ~/src  
 cd ~/src  
 git clone https://github.com/PX4/Firmware.git  
 cd Firmware  
 git submodule update --init --recursive  
-## 7.2 Test  
+## 8.2 Test  
 cd ~/src/Firmware  
 make posix_sitl_default gazebo  
