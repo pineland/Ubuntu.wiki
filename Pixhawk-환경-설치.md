@@ -3,8 +3,7 @@
 1.2 노트북 cmos에 usb로 부팅이 우선되도록 설정한다.  
 1.3 usb로 부팅하여 ubuntu 설치화면이 올라오면 순서에 따라 설치한다. (english 버전 설치, 키보드는 101/103키 호환으로 설정)  
 
-file:///home/pineland/Pictures/First%20screen%20after%20installing%20Ubuntu1604.png
-![file:///home/pineland/Pictures/First%20screen%20after%20installing%20Ubuntu1604.png](file:///home/pineland/Pictures/First%20screen%20after%20installing%20Ubuntu1604.png)
+
  
 # 2. Ubuntu에 ROS kinetic 설치
 
