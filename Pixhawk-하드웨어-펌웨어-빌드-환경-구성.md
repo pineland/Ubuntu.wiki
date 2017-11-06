@@ -11,3 +11,6 @@ sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded -y
 sudo apt-get update  
 sudo apt-get install python-serial openocd \  
     flex bison libncurses5-dev autoconf texinfo build-essential libftdi-dev libtool zlib1g-dev python-empy gcc-arm-none-eabi -y  
+
+# 4. 빌드  
+make px4fmu-v2_default
