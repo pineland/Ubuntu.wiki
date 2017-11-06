@@ -5,6 +5,17 @@
 
 ![](https://github.com/pineland/images/blob/72aaf9400789acf913f5a7a08d6890a910b15f72/First%20screen%20after%20installing%20Ubuntu1604.png)
  
+# 2. 개발환경 라이브러리 설치  
+sudo add-apt-repository ppa:george-edison55/cmake-3.x -y  
+sudo apt-get update  
+sudo apt-get install python-argparse git-core wget zip  python-empy qtcreator cmake build-essential genromfs -y
+
+# 3. 시뮬레이션을 위한 라이브러리 설치  
+sudo apt-get install ant protobuf-compiler libeigen3-dev libopencv-dev openjdk-7-jdk openjdk-7-jre clang-3.5 lldb-3.5 -y  
+# 4. Firmware 다운로드  
+git clone https://github.com/PX4/Firmware.git --branch v1.2.0  
+
+------------------------------------------------------------------------------------
 # 2. Ubuntu에 ROS kinetic 설치
 
   * 주요 참고사이트
