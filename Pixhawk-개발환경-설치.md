@@ -1,7 +1,7 @@
 # 1. Ubuntu 16.04를 설치
 1.1 usb에 부팅 installer를 설치하여 부팅디스크를 만든다.  
 1.2 노트북 cmos에 usb로 부팅이 우선되도록 설정한다.  
-1.3 usb로 부팅하여 ubuntu 설치화면이 올라오면 순서에 따라 설치한다. (english 버전 설치, 키보드는 101/103키 호환으로 설정)  
+1.3 usb로 부팅하여 Ubuntu 설치화면이 올라오면 순서에 따라 설치한다. (English 버전 설치, 노트북에서의 키보드는 101/103키 호환으로 설정 권고)  
 
 ![](https://github.com/pineland/images/blob/72aaf9400789acf913f5a7a08d6890a910b15f72/First%20screen%20after%20installing%20Ubuntu1604.png)
  
