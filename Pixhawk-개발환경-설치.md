@@ -15,6 +15,9 @@ sudo apt-get install ant protobuf-compiler libeigen3-dev libopencv-dev openjdk-7
 # 4. Firmware 다운로드  
 git clone https://github.com/PX4/Firmware.git --branch v1.2.0  
 
+# 4. 빌드  
+make posix_sitl_default  
+
 ------------------------------------------------------------------------------------
 # 2. Ubuntu에 ROS kinetic 설치
 
