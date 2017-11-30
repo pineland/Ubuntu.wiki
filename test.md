@@ -1,1 +1,0 @@
-9.2 Set up the compile environment and build ; add the following sentences to CMake file(~/catkin_ws/src/mavros/mavros/CMakeLists.txt)
