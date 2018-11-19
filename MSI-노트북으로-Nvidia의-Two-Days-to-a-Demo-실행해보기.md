@@ -34,18 +34,18 @@
        sudo update-grub2  
      - 이상의 작업을 마친후, Recovery Menu에서 <Resume normal booting> 선택  
 
-## 1.10 Nvidia graphic driver 설치  
-  1.10.1 Add the Official Graphic Cards PPA  
+## 1.8 Nvidia graphic driver 설치  
+  1.8.1 Add the Official Graphic Cards PPA  
     sudo add-apt-repository ppa:graphics-drivers/ppa  
     sudo apt-get update  
     ; Check which Nvidia Driver Version is the latest: Go to https://www.geforce.com/drivers and pick your GPU, check which one is the non-beta. Today the version is 390.  
-  1.10.2 Leave the X server  
+  1.8.2 Leave the X server  
     Press Ctrl+Alt+F1. it should give you a black screen asking you to log in.  
-  1.10.3 After logging in, shut down the x-server.  
+  1.8.3 After logging in, shut down the x-server.  
     sudo service lightdm stop    
-  1.10.3 Install Nvidia driver.    
+  1.8.3 Install Nvidia driver.    
     sudo apt-get install nvidia-390  
-  1.10.4 Reboot your PC.  
+  1.8.4 Reboot your PC.  
     sudo reboot  
 
 1.11 Disable UEFI Secure boot 
