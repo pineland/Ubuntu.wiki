@@ -2,7 +2,7 @@
   
 # 1. MSI notebook(with Nvidia gtx1060)에서의 Ubuntu 16.04 LTS 설치  
 ## 1.1 Ubuntu 16.04 download  
-  - 우분투 공식 사이트(http://releases.ubuntu.com/16.04/)에서 64비트버전의 ubuntu-16.04.5-desktop-amd64.iso 다운로드  
+  - 우분투 공식 사이트(http://releases.ubuntu.com/16.04/) 에서 64비트버전의 ubuntu-16.04.5-desktop-amd64.iso 다운로드  
 ## 1.2 Ubuntu 부팅 usb(4G 이상 필요) 만들기  
 ###   i) Manual하기 부팅 USB 만들기  
 ###       1.2.1 USB format  
