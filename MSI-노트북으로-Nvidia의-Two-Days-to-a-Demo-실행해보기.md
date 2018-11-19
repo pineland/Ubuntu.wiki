@@ -18,7 +18,7 @@
    - HDD(100G, /), Swap(20G, 최소 메모리 크기만큼 잡아줘야 함)
    - 부팅영역을 Window Boot Manager으로 설정
 
-## 1.5 CMOS 진입 && Boot 조정화면에서 부트매니저 우선순위 조정 : Window boot manager -> Ubuntu grub
+## 1.5 CMOS의 Boot 조정화면(UEFI Hard Disk Drive BBS Priorities)에서 부트매니저 우선순위 조정 : Window boot manager -> Ubuntu grub
 
 ## 1.6 grub의 메뉴 중에 recovery mode로 진입
 
