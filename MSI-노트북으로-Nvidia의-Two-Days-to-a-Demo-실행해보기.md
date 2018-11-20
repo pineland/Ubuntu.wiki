@@ -19,9 +19,9 @@
 ## 1.4 부팅 시작할때, 화살표를 지속 누르면 우분트 설치 옵션을 선택하는 화면 진입
    - F6키를 사용하여 nomodeset을 지정하고, Install Ubuntu를 선택하여 설치 시작
 grub 설치화면이 나타나면 순서대로 설치
-   - / : Primary, Beginning of this space, EXT4 journaling file system, 최소 20G 이상  
-   - /home : Primary, Beginning of this space, EXT4 journaling file system, 가용한 크기  
-   - Swap : 보통 장착 메모리 크기 
+   - / : Primary, Beginning of this space, EXT4 journaling file system, 최소 20G 이상 (100G)  
+   - /home : Primary, Beginning of this space, EXT4 journaling file system, 가용한 크기 (200G)  
+   - Swap : 보통 장착 메모리 크기 (40G)  
    - 부팅영역을 Window Boot Manager으로 설정  
 
 ## 1.5 CMOS의 Boot 조정화면(UEFI Hard Disk Drive BBS Priorities)에서 부트매니저 우선순위 조정 : Window boot manager -> Ubuntu grub
