@@ -1,7 +1,7 @@
 * reference site : https://developer.nvidia.com/embedded/twodaystoademo  
   
 # 1. MSI notebook(GS73VR 7RF stealth, with Nvidia gtx1060)에서의 Ubuntu 16.04 LTS 설치  
-
+* 참고사이트 : https://www.tecmint.com/install-ubuntu-16-04-alongside-with-windows-10-or-8-in-dual-boot/
 ## 1.1 Ubuntu 16.04 download  
   - 우분투 공식 사이트(http://releases.ubuntu.com/16.04/) 에서 64비트버전의 ubuntu-16.04.5-desktop-amd64.iso 다운로드  
 
@@ -15,8 +15,10 @@
 ## 1.3 CMOS 진입 && Booting sequence 바꾸기 : USB 부팅매체를 앞쪽으로 조정
 
 ## 1.4 부팅 시작 && grub 설치화면이 나타나면 순서대로 설치
-   - HDD(100G, /), Swap(20G, 최소 메모리 크기만큼 잡아줘야 함)
-   - 부팅영역을 Window Boot Manager으로 설정
+   - / : Primary, Beginning of this space, EXT4 journaling file system, 최소 20G 이상  
+   - /home : Primary, Beginning of this space, EXT4 journaling file system, 가용한 크기  
+   - Swap : 보통 장착 메모리 크기 
+   - 부팅영역을 Window Boot Manager으로 설정  
 
 ## 1.5 CMOS의 Boot 조정화면(UEFI Hard Disk Drive BBS Priorities)에서 부트매니저 우선순위 조정 : Window boot manager -> Ubuntu grub
 
