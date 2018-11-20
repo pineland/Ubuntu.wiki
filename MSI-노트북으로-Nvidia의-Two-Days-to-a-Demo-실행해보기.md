@@ -12,9 +12,13 @@
        1.2.3 USB에 복사  
    ii) USB installer Utility를 사용하여 부팅 USB 만들기 : Utility 안내에 따라 입력 설정 && 시작(굽기)
 
-## 1.3 CMOS 진입 && Booting sequence 바꾸기 : USB 부팅매체를 앞쪽으로 조정
+## 1.3 CMOS 설정변경  
+   - Boot 모드 변경 : UEFI -> Legacy
+   - Booting sequence 변경 : USB 부팅매체를 앞쪽으로 조정  
 
-## 1.4 부팅 시작 && grub 설치화면이 나타나면 순서대로 설치
+## 1.4 부팅 시작할때, 화살표를 지속 누르면 우분트 설치 옵션을 선택하는 화면 진입
+   - F6키를 사용하여 nomodeset을 지정하고, Install Ubuntu를 선택하여 설치 시작
+grub 설치화면이 나타나면 순서대로 설치
    - / : Primary, Beginning of this space, EXT4 journaling file system, 최소 20G 이상  
    - /home : Primary, Beginning of this space, EXT4 journaling file system, 가용한 크기  
    - Swap : 보통 장착 메모리 크기 
