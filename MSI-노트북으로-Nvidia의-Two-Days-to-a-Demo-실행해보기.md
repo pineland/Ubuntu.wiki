@@ -12,7 +12,8 @@
        1.2.3 USB에 복사  
    ii) USB installer Utility를 사용하여 부팅 USB 만들기 : Utility 안내에 따라 입력 설정 && 시작(굽기)
 
-## 1.3 CMOS 설정변경  
+## 1.3 CMOS 설정변경 
+   - disable Secure Boot 
    - Boot 모드 변경 : UEFI -> Legacy
    - Booting sequence 변경 : USB 부팅매체를 앞쪽으로 조정  
 
