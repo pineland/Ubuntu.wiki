@@ -23,9 +23,10 @@ grub 설치화면이 나타나면 순서대로 설치
    - / : Primary, Beginning of this space, EXT4 journaling file system, 최소 20G 이상 (100G)  
    - /home : Primary, Beginning of this space, EXT4 journaling file system, 가용한 크기 (200G)  
    - Swap : 보통 장착 메모리 크기 (40G)  
-   - 부팅영역을 /dev/sda1으로 설정  
+   - 부팅영역을 Window Boot manager으로 설정  
 
-## 1.5 CMOS의 Boot 조정화면(UEFI Hard Disk Drive BBS Priorities)에서 부트매니저 우선순위 조정 : Window boot manager -> Ubuntu grub  
+## 1.5 부팅 USB 제거 && CMOS의 Boot loader 조정  
+   - CMOS의 Boot 조정화면(UEFI Hard Disk Drive BBS Priorities)에서 부트매니저 우선순위 조정 : Window boot manager -> Ubuntu grub  
   
 ## 1.6 grub의 메뉴 중에 recovery mode로 진입  
   
