@@ -37,7 +37,7 @@
    - CMOS의 Boot 조정화면(UEFI Hard Disk Drive BBS Priorities)에서 순위 조정 : 1. Ubuntu   2. Window boot manager  
   
 ## 1.7 Ubuntu 내에서 Nouveau 드라이버와 Nvidia GPU 충돌문제 해결하기  
-   1.7.1 Install Ubuntu 화면에서 recovery 모드로 들어가 root 쉘 진입
+   1.7.1 Install Ubuntu 화면에서 recovery 모드로 들어가 root 쉘 진입  
    1.7.2 Grub 부팅 옵션 수정(nouveau off)  ;설치 완료 후 부팅하게 되면 다시 nouveau가 작동하여 실부팅이 않됨  
      - Grub 설정하면으로 가서 recovery mode 선택&&진입  
      - sudo vi /etc/default/grub으로 편집기 열기  
