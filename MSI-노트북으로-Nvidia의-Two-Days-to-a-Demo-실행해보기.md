@@ -44,7 +44,7 @@
        GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nomodeset"  
      - 커맨드 상에서  
        sudo update-grub2  
-     - 이상의 작업을 마친후, Recovery Menu에서 <Resume normal booting> 선택  
+     - 이상의 작업을 마친후, Recovery Menu에서 Resume normal booting 선택  
   
 ## 1.8 Nvidia graphic driver 설치  
   1.8.1 테더링을 통한 인터넷 네트워크 연결  
