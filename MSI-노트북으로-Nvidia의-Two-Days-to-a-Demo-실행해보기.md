@@ -13,7 +13,9 @@
    ii) USB installer Utility를 사용하여 부팅 USB 만들기 : Utility 안내에 따라 입력 설정 && 시작(굽기)  
   
 ## 1.3 부팅 USB 꽂기 && CMOS 설정변경  
-   - Booting sequence 변경 : USB 부팅매체를 앞쪽으로 조정
+   - Fast Boot : disable  
+   - Boot mode : UEFI  
+   - Booting sequence 변경 : USB 부팅매체를 앞쪽으로 조정  
    - disable Secure Boot  
    - Boot 모드 : UEFI  
   
