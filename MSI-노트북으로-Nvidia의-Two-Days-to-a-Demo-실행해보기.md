@@ -40,11 +40,11 @@
    1.7.2 "failsafeX" 선택을 통한 Disable graphic card  
    1.7.3 resume(Resume normal boot) 선택을 통한 normal boot  
    1.7.4 우분투에 로그인한 후, 인터넷이 연결된 상태에서 터미널을 하나 열어서(ctrl+alt+T) Nvidia Driver 설치  
-         sudo apt-get install --reinstall ca-certificates  
+ <box>        sudo apt-get install --reinstall ca-certificates  
          sudo apt-get update  
          sudo apt purge 'nvidia.*'  
          sudo add-apt-repository ppa:graphics-drivers/ppa  
          sudo apt update  
          sudo apt-get install nvidia-375  
          reboot  
-  
+  </box>
