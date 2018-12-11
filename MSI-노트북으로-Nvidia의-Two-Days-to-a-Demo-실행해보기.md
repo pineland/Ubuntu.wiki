@@ -1,7 +1,7 @@
 * reference site : https://developer.nvidia.com/embedded/twodaystoademo  
   
 # 1. 기존 윈도우10이 설치된 MSI notebook(GS73VR 7RF stealth, with Nvidia gtx1060)에서의 Ubuntu 16.04 LTS 설치하여 멀티부팅  
-* 참고사이트 : https://www.tecmint.com/install-ubuntu-16-04-alongside-with-windows-10-or-8-in-dual-boot/  
+* 참고사이트 : https://github.com/0i0/MSI-GS63VR_Ubuntu
 ## 1.1 Ubuntu 16.04 download  
   - 우분투 공식 사이트(http://releases.ubuntu.com/16.04/) 에서 64비트버전의 ubuntu-16.04.5-desktop-amd64.iso 다운로드  
   
@@ -15,7 +15,6 @@
 ## 1.3 부팅 USB 꽂기 && CMOS 설정변경  
    - Boot mode : UEFI  
    - disable Secure Boot  
-   - Boot 모드 : UEFI  
    - Booting sequence 변경 : USB 부팅매체를 앞쪽으로 조정  
   
 ## (option)1.4 부팅 메뉴에서 nomodeset 설정  
