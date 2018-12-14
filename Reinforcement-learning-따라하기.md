@@ -1,6 +1,6 @@
 * 참조 : http://www.kwangsiklee.com/2018/02/%EC%A0%95%EB%A6%AC-ubuntu%EC%84%9C%EB%B2%84%EC%97%90-nvidia-docker-%EC%84%A4%EC%B9%98-%ED%95%98%EA%B8%B0/
 
-## 1. 사전설치
+### 1. 사전설치
 nvidia-docker 설치전 아래의 사항들이 설치되어 있어야 한다.  
 * nvidia driver  
 * docker  
