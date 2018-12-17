@@ -1,7 +1,7 @@
 * 참조 : https://chunml.github.io/ChunML.github.io/project/Installing-NVIDIA-Docker-On-Ubuntu-16.04/
 
 ### 1. nvidia-driver 설치  
-MSI노트북(with GTX-1060)에서 Ubuntu 설치에서 nvidia-driver 설치 참조  
+MSI노트북(with GTX-1060)에서 Ubuntu 설치에서 nvidia-driver(410) 설치 참조  
 
 ### 2. docker 설치   
 2.1 기존 old버전 docker 제거  
