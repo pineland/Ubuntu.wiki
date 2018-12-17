@@ -10,7 +10,7 @@
         1.2.1 USB format  
         1.2.2 ISO 압축 풀기  
         1.2.3 USB에 복사  
-    #### ii) USB installer Utility를 사용하여 부팅 USB 만들기  
+    ### ii) USB installer Utility를 사용하여 부팅 USB 만들기  
         - Utility 안내에 따라 입력 설정 && 시작(굽기)  
   
 ## 3. 부팅 USB 꽂기 && CMOS 설정변경  
@@ -33,7 +33,7 @@
         - Swap : 보통 장착 메모리 크기 (16G)  
         - 부팅영역을 Window Boot manager으로 설정  
    
-##6. 부팅 USB 제거 && CMOS의 Boot loader 조정  
+## 6. 부팅 USB 제거 && CMOS의 Boot loader 조정  
     - CMOS의 Boot 조정화면(UEFI Hard Disk Drive BBS Priorities)에서 순위 조정  
         > 1. Ubuntu   2. Window boot manager  
   
