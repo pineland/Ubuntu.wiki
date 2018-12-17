@@ -2,11 +2,11 @@
   
 * 기존 윈도우10가 설치된 MSI notebook(GS73VR 7RF stealth, with Nvidia gtx1060)에서의 Ubuntu 16.04 LTS 설치하여 멀티부팅  
 
-##1. Ubuntu 16.04 download  
+## 1. Ubuntu 16.04 download  
     - download ubuntu-16.04.5-desktop-amd64.iso from http://releases.ubuntu.com/16.04/  
   
-##2. Ubuntu 부팅 usb(4G 이상 필요) 만들기  
-    ###i) Manual하기 부팅 USB 만들기  
+## 2. Ubuntu 부팅 usb(4G 이상 필요) 만들기  
+    ### i) Manual하기 부팅 USB 만들기  
         1.2.1 USB format  
         1.2.2 ISO 압축 풀기  
         1.2.3 USB에 복사  
