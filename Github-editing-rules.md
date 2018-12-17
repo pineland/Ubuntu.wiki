@@ -27,7 +27,12 @@ Or this?
 
 [a backtick (`)](/url) and [another backtick (`)](url).
 
+<pre><code>foo→baz→→bim
+</code></pre>
 
+<pre><code>a→a
+ὐ→a
+</code></pre>
 
 > Blockquote [foo].
 >
