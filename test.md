@@ -1,5 +1,18 @@
-paragraph
-    code?
+1. one
+
+2. two
+3. three
+Or this?
+
+1.  one
+    - a
+
+    - b
+2.  two
+
+ 8. item 1
+ 9. item 2
+10. item 2a
 
 > Blockquote [foo].
 >
