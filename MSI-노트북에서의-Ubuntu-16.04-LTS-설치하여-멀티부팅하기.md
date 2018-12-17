@@ -1,6 +1,6 @@
 * 참고사이트 : https://github.com/0i0/MSI-GS63VR_Ubuntu
   
-<기존 윈도우10가 설치된 MSI notebook(GS73VR 7RF stealth, with Nvidia gtx1060)에서의 Ubuntu 16.04 LTS 설치하여 멀티부팅>  
+* 기존 윈도우10가 설치된 MSI notebook(GS73VR 7RF stealth, with Nvidia gtx1060)에서의 Ubuntu 16.04 LTS 설치하여 멀티부팅  
 
 ##1. Ubuntu 16.04 download  
     - download ubuntu-16.04.5-desktop-amd64.iso from http://releases.ubuntu.com/16.04/  
