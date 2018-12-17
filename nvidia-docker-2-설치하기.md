@@ -46,4 +46,9 @@ MSI노트북(with GTX-1060)에서 Ubuntu 설치에서 nvidia-driver(410) 설치 
 `  $ sudo pkill -SIGHUP dockerd`  
   
 3.5 Verify the installation by running the latest CUDA image  
-`  $ docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi`  
+`  $ sudo docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi`  
+  
+### 4. sudo 없이 사용하기
+`  $ sudo groupadd docker`
+`  $ sudo gpasswd -a $USER docker`
+`  $ docker run hello-world`
