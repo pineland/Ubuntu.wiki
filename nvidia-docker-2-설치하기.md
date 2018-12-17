@@ -51,5 +51,5 @@ MSI노트북(with GTX-1060)에서 Ubuntu 설치에서 nvidia-driver(410) 설치 
 ### 4. sudo 없이 사용하기  
 `  $ sudo groupadd docker`  
 `  $ sudo gpasswd -a $USER docker`  
-`  Either `newgrp docker` or logout/in  
+Either `newgrp docker` or logout/in  
 `  $ docker run hello-world`  
