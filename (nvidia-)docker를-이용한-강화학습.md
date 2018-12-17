@@ -1,5 +1,5 @@
 ### 1. 환경설정  
-   ```- docker 또는 nvidia-docker 2 설치는 `nvidia-docker 2` 설치 참조  
+   `- docker 또는 nvidia-docker 2 설치는 `nvidia-docker 2` 설치 참조  
   
   
 ### 2. 텐서플로 이용  
