@@ -25,7 +25,7 @@ Or this?
 -  fum
 
 
-[a backtick (`)](/url) and [another backtick (`)](/url).
+[a backtick (`)](/www.naver.com) and [another backtick (`)](/www.google.com).
 
 
 
