@@ -1,19 +1,19 @@
 ### 1. 환경설정  
-- docker 또는 nvidia-docker 2 설치는 `nvidia-docker 2` 설치 참조  
+   ``- docker 또는 nvidia-docker 2 설치는 `nvidia-docker 2` 설치 참조  
   
   
 ### 2. 텐서플로 이용  
   
 2.1 docker image를 가져온다.  
-  > docker search tensorflow  
-  > docker pull tensorflow/tensorflow  
+  `> docker search tensorflow`  
+  `> docker pull tensorflow/tensorflow`  
   
 2.2 docker를 통한 jupyter notebook server를 띄운다.   
-  > docker run -it -p 8888:8888 -v /home/pineland/jupyter:/jupyter tensorflow/tensorflow:latest /bin/bash  
+  `> docker run -it -p 8888:8888 -v /home/pineland/jupyter:/jupyter tensorflow/tensorflow:latest /bin/bash`  
     - 실행된 명령어 아래에 토큰값이 뜬다.  
 
 2.3. jupyter notebook을 실행시킨다.  
-  > http://0.0.0.0:8888/?token=~~~~~~~  (토큰은 위 토큰값을 최초에만 입력)  
+  `> http://0.0.0.0:8888/?token=~~~~~~~`  (토큰은 위 토큰값을 최초에만 입력)  
   
   
 ### 3. 강화학습 이용  
