@@ -9,6 +9,11 @@ nvidia-docker 설치전 아래의 사항들이 설치되어 있어야 한다.
 # nvidia-docker 1.0을 설치한 적이 있으면 아래 스크립트를 실행해준다.  
 docker volume ls -q -f driver=nvidia-docker | xargs -r -I{} -n1 docker ps -q -a -f volume={} | xargs -r docker rm -f  
 sudo apt-get purge -y nvidia-docker  
+
+※ 참고 : 기존 nvidia-docker, docker 삭제하기  
+   - sudo apt-get purge nvidia-docker  
+   - rm -rf /var/lib/nvidia-docker  
+   - sudo apt-get purge docker-ce  
   
 # 레파지토리 추가  
 curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -  
