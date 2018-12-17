@@ -47,5 +47,5 @@
          sudo apt purge 'nvidia.*'  
          sudo add-apt-repository ppa:graphics-drivers/ppa  
          sudo apt-get update  
-         sudo apt-get install nvidia-375 또는 nvidia-387(nvidia-docker 구축관련)  
+         sudo apt-get install nvidia-410 (375 또는 387도 login loop 미발생)  
          reboot  
