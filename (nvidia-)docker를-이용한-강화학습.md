@@ -21,7 +21,7 @@
 3.1 docker image를 가져온다.  
   `> docker pull jaimeps/rl-gym`  
     - Includes:
-* Basics: NumPy, Pandas, Scipy, Jupyter, Matplotlib
+`-` Basics: NumPy, Pandas, Scipy, Jupyter, Matplotlib
 * Deep Learning: TensorFlow, Keras
 * Reinforcement Learning:Keras-RL, baselines, TensorForce
 * Environments:AI Gym
