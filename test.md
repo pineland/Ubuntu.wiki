@@ -14,6 +14,12 @@ Or this?
  9. item 2
 10. item 2a
 
+
+* a
+* * * * *
+* b
+
+
 > Blockquote [foo].
 >
 > [foo]: /www.navercom
