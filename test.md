@@ -1,3 +1,6 @@
+paragraph
+    code?
+
 > Blockquote [foo].
 >
 > [foo]: /www.navercom
