@@ -35,17 +35,18 @@
    
 ## 6. 부팅 USB 제거 && CMOS의 Boot loader 조정  
     - CMOS의 Boot 조정화면(UEFI Hard Disk Drive BBS Priorities)에서 순위 조정  
-        > 1. Ubuntu   2. Window boot manager  
+        1. Ubuntu  
+        2. Window boot manager  
   
 ## 7. Login loop 문제 해결하기  
     7.1 부팅 메뉴(Grub)에서 "Advance Options for Ubuntu" 선택  
     7.2 "failsafeX" 선택을 통한 Disable graphic card  
     7.3 resume(Resume normal boot) 선택을 통한 normal boot  
     7.4 After login Ubuntu, connect internet, open a terminal(ctrl+alt+T), and install Nvidia Driver  
-        `$sudo apt-get install --reinstall ca-certificates`  
-        `$sudo apt-get update`  
-        `$sudo apt purge 'nvidia.*'`  
-        `$sudo add-apt-repository ppa:graphics-drivers/ppa`  
-        `$sudo apt-get update`  
-        `$sudo apt-get install nvidia-410` (375 또는 387도 login loop 미발생)  
-        `$reboot`  
+        $sudo apt-get install --reinstall ca-certificates  
+        $sudo apt-get update  
+        $sudo apt purge 'nvidia.*'  
+        $sudo add-apt-repository ppa:graphics-drivers/ppa  
+        $sudo apt-get update  
+        $sudo apt-get install nvidia-410 (375 또는 387도 login loop 미발생)  
+        $reboot  
