@@ -17,12 +17,12 @@
   
   
 ### 3. 강화학습 이용  
-  * 참고사이트 : https://github.com/jaimeps/docker-rl-gym   
-3.1 docker image를 가져온다.  
-  `> docker pull jaimeps/rl-gym`  
-    - Includes:  
-        * Basics: NumPy, Pandas, Scipy, Jupyter, Matplotlib  
-        * Deep Learning: TensorFlow, Keras  
-        * Reinforcement Learning:Keras-RL, baselines, TensorForce  
-        * Environments:AI Gym   
-        * Others: ipywidgets, h5py  
+    * 참고사이트 : https://github.com/jaimeps/docker-rl-gym  
+    3.1 docker image를 가져온다.  
+        `> docker pull jaimeps/rl-gym`  
+            - Includes:  
+                * Basics: NumPy, Pandas, Scipy, Jupyter, Matplotlib  
+                * Deep Learning: TensorFlow, Keras  
+                * Reinforcement Learning:Keras-RL, baselines, TensorForce  
+                * Environments:AI Gym   
+                * Others: ipywidgets, h5py  
