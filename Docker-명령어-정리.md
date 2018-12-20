@@ -7,7 +7,7 @@
     * docker inspect <container_name>  ;좀 더 자세한 내용 확인  
 ### 1.3 컨테이너 이름 변경  
     * docker rename <first_name> <second_name>   
-### 1.5 컨테이너 외부에 노출하기(외부 단말기에서 컨테이너 내의 응용프로그램 접속)  
+### 1.4 컨테이너 외부에 노출하기(외부 단말기에서 컨테이너 내의 응용프로그램 접속)  
     * docker run -it --name <container_name> -p 80:80 <이미지명>  
     * docker run -it --name <container_name> -p 80:80 -p 7777:7777 <이미지명>  ;여러개의 포트 매핑  
     * docker run -it --name <container_name> -p 192.168.0.100:7777:80 <이미지명>  ;호스트의 특정 ip를 사용  
@@ -18,7 +18,7 @@
     * docker exec <container_name> ping -c webserver  
 ### 1.7 컨테이너에 들어가지 않고 특정 명령어 실행하기  
     * docker exec <container_name> ls  
-### 1.7 호스트 볼륨 공유(디렉토리 단위, 파일 단위)
+### 1.8 호스트 볼륨 공유(디렉토리 단위, 파일 단위)
     * docker exec -v /home/pineland:/root -v /usr/abc.txt:/usr/abc.txt --name container1 ubuntu:16.04   
     * docker run -it --name container2 --volumes-from container1 ubuntu:16.04 && \  
         docker run -it --name container3 --volumes-from container1 ubuntu:16.04  
@@ -31,12 +31,24 @@
     root@60f13cc434:~# cat /root/volume
         hello, volume!  
     * docker inspect --type volume myvolume  ;myvolume의 물리적인 저장위치 등 상세정보 확인  
-### 1.7 컨테이너를 중단하지 않고 빠져나오기 : ctrl + P, Q  
-### 1.4 컨테이너 동작 중단  
+### 1.9 컨테이너를 중단하지 않고 빠져나오기 : ctrl + P, Q  
+### 1.10 컨테이너 동작 중단  
     * docker stop <container_name>  
     * docker stop $(docker ps -a -q)  ;모든 컨테이너 중단   
-### 1.4 중단된 컨테이너 (재)시작  
+### 1.11 중단된 컨테이너 (재)시작  
     * docker start <container_name>  또는 docker restart <container_name>  
-### 1.5 컨테이너 삭제  
+### 1.12 컨테이너 삭제  
     * docker rm <container_name> 또는 강제 삭제의 경우 -f 옵션 추가   
     * docker rm $(docker ps -a -q)  ;모든 컨테이너 삭제  
+  
+## 2. 도커 네트워크 관리(시작하세요! 도커 pp.46 ~)    
+### 2.1 네트워크의 바인딩 현황 확인(시작하세요! 도커 pp.48 그림 참조)  
+    * brctl show docker0  
+### 2.2 네트워크 목록 확인  
+    * docker network ls  
+### 2.3 네트워크의 자세한 정보 확인  
+    * docker network inspect <driver_name>  ;subnet, gateweay, bridge 정보 등 확인  
+### 2.4 브리지 네트워크 생성
+    * docker network create --driver bridge mybridge  
+    * docker run -it --name mynetwork_container --net mybridge \
+        ubuntu:16.04  ;위에서 생성한 mybridge 사용  
