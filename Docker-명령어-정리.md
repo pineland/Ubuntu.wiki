@@ -55,4 +55,4 @@
         ubuntu:16.04  ;위에서 생성한 mybridge를 통하여 네트워크 연결  
     root@60f13cc434:~# ifconfig  
     eth0    Link encap:Ethernet HWaddr 02:42:ac:12:00:00:02  
-            inet addr:**172.18.0.2** Bcast:0.0.0.0 Mast:255.255.0.0  ;새로운 IP대역이 할당됨   
+            inet addr:__172.18.0.2__ Bcast:0.0.0.0 Mast:255.255.0.0  ;새로운 IP대역이 할당됨   
