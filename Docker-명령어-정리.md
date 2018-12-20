@@ -1,3 +1,9 @@
+## 0. 도커 서비스 관리   
+### 0.1 서비스 시작/중지  
+    $ service docker start(또는 stop)  
+  
+***
+
 ## 1. 컨테이너 관리  
 ### 1.1 컨테이너 생성  
     $ docker run -it ubuntu:16.04 /bin/bash  ;run명령어는 pull, create, start의 집합체  
@@ -19,7 +25,7 @@
 ### 1.7 컨테이너에 들어가지 않고 특정 명령어 실행하기  
     $ docker exec <container_name> ls  
 ### 1.8 호스트 볼륨 공유(디렉토리 단위, 파일 단위)
-    $ docker exec -v /home/pineland:/root -v /usr/abc.txt:/usr/abc.txt --name container1 ubuntu:16.04   
+    $ docker exec -v $(pwd)/dock_dir/:/root -v /usr/abc.txt:/usr/abc.txt --name container1 ubuntu:16.04   
     $ docker run -it --name container2 --volumes-from container1 ubuntu:16.04 && \  
         docker run -it --name container3 --volumes-from container1 ubuntu:16.04  
         ; container1의 공유된 디렉토리(파일)를 container2,3이 함께 공유
@@ -32,6 +38,7 @@
         hello, volume!  
     $ docker inspect --type volume myvolume  ;myvolume의 물리적인 저장위치 등 상세정보 확인  
 ### 1.9 컨테이너를 중단하지 않고 빠져나오기 : ctrl + P, Q  
+    $ docker attach <container_name>  ;컨테이너에 다시 들어가기       
 ### 1.10 컨테이너 동작 중단  
     $ docker stop <container_name>  
     $ docker stop $(docker ps -a -q)  ;모든 컨테이너 중단   
@@ -43,7 +50,7 @@
   
 ***
 
-## 2. 도커 네트워크 관리(시작하세요! 도커 pp.46 ~)    
+## 2. 네트워크 관리(시작하세요! 도커 pp.46 ~)    
 ### 2.1 네트워크의 바인딩 현황 확인(시작하세요! 도커 pp.48 그림 참조)  
     $ brctl show docker0  
 ### 2.2 네트워크 목록 확인  
@@ -84,3 +91,28 @@
     $ docker run -it --name network_alias_ping --net mybridge ubuntu:16.04  ;별도의 컨테이너 생성  
     root@60f13cc434:~# ping -c 1 alicek106  ;ping을 날려본다.  
     => 컨테이너 3개의 IP로 각각 ping이 전송되는 것을 확인할 수 있다.  
+  
+***
+
+## 3. 이미지 관리   
+### 3.1 hub/로컬에서 이미지 찾기   
+    $ docker search ubuntu  
+    $ docker images  
+### 3.2 이미지 생성   
+    $ docker run -it --name commit_test ubuntu:16.04   
+    root@60f13cc434:~# echo test_first! >> first.txt  
+    $ docker commit -a "Y. Kim"(저자) -m "My first image" commit_test commit_test:first  
+        sha256:fagfabnfdp4r2p3effdf09330934eer...  ;로컬에 이미지 생성($docker images로 확인가능)  
+### 3.3 이미지 이름 변경   
+    $ docker tag commit_test:first commit_test:second   
+### 3.3 이미지 삭제   
+    $ docker stop commit_test && docker rm commit_test  
+    $ docker rmi commit_test:second    
+### 3.4 이미지를 파일로 만들기 / 다시 로드하기      
+    $ docker save -o ubuntu_16_04.tar ubuntu:16.04  ;컨테이너의 설정정보를 포함한 모든 데이터  
+    $ docker load -i ubuntu_16_04.tar   
+    $ docker export -o ubuntu_16_04.tar ubuntu:16.04  ;detached 모드 등 컨테이너 설정정보는 제외  
+    $ docker import -i ubuntu_16_04.tar   
+### 3.5 이미지 배포 : 도커 허브 또는 이미지 파일 전송   
+    $ docker login  ;도커 허브에 로그인  
+    $ docker push ubuntu:16.04   
