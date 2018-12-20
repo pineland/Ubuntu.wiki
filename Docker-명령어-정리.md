@@ -105,14 +105,26 @@
         sha256:fagfabnfdp4r2p3effdf09330934eer...  ;로컬에 이미지 생성($docker images로 확인가능)  
 ### 3.3 이미지 이름 변경   
     $ docker tag commit_test:first commit_test:second   
-### 3.3 이미지 삭제   
+### 3.4 이미지 삭제   
     $ docker stop commit_test && docker rm commit_test  
     $ docker rmi commit_test:second    
-### 3.4 이미지를 파일로 만들기 / 다시 로드하기      
+### 3.5 이미지를 파일로 만들기 / 다시 로드하기      
     $ docker save -o ubuntu_16_04.tar ubuntu:16.04  ;컨테이너의 설정정보를 포함한 모든 데이터  
     $ docker load -i ubuntu_16_04.tar   
     $ docker export -o ubuntu_16_04.tar ubuntu:16.04  ;detached 모드 등 컨테이너 설정정보는 제외  
     $ docker import -i ubuntu_16_04.tar   
-### 3.5 이미지 배포 : 도커 허브 또는 이미지 파일 전송   
+### 3.6 이미지 배포 : 도커 허브 또는 이미지 파일 전송   
     $ docker login  ;도커 허브에 로그인  
     $ docker push ubuntu:16.04   
+  
+***
+
+## 4. 그래픽 포워딩(X11 Forwarding)   
+### 4.1 docker를 이용한 ROS의 rqt 시현하기  
+    $ docker run -it --user=root(또는 $USER) --env="DISPLAY" \  
+        --volume="/etc/group:/etc/group:ro" \  
+        --volume="/etc/passwd:/etc/passwd:ro" \  
+        --volume="/etc/shadow:/etc/shadow:ro" \  
+        --volume="/etc/sudoers.d:/etc/sudoers.d:ro" \  
+        --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" \  
+        osrf/ros:indigo-desktop-full rqt  
