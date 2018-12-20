@@ -41,6 +41,8 @@
     $ docker rm <container_name> 또는 강제 삭제의 경우 -f 옵션 추가   
     $ docker rm $(docker ps -a -q)  ;모든 컨테이너 삭제  
   
+***
+
 ## 2. 도커 네트워크 관리(시작하세요! 도커 pp.46 ~)    
 ### 2.1 네트워크의 바인딩 현황 확인(시작하세요! 도커 pp.48 그림 참조)  
     $ brctl show docker0  
