@@ -79,6 +79,6 @@
         --net mybridge --net-alias alicek106 ubuntu:16.04  
     $ docker inspect network_alias_container1(2 또는 3) | grep IPAddress \  
         "SecondaryIPAddress": null, "IPAddress": "", "IPAddress": "172.18.0.3",  ;IP 할당은 RR방식  
-    $ docker run -it --name network_alias_ping **--net mybridge** ubuntu:16.04  ;별도의 컨테이너 생성  
+    $ docker run -it --name network_alias_ping --net mybridge ubuntu:16.04  ;별도의 컨테이너 생성  
     root@60f13cc434:~# ping -c 1 alicek106  ;ping을 날려본다.  
     => 컨테이너 3개의 IP로 각각 ping이 전송되는 것을 확인할 수 있다.  
