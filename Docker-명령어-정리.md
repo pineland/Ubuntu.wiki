@@ -55,4 +55,30 @@
         ubuntu:16.04  ;위에서 생성한 mybridge를 통하여 네트워크 연결  
     root@60f13cc434:~# ifconfig  
     eth0    Link encap:Ethernet HWaddr 02:42:ac:12:00:00:02  
-            inet addr:__172.18.0.2__ Bcast:0.0.0.0 Mast:255.255.0.0  ;새로운 IP대역이 할당됨   
+            inet addr:172.18.0.2 Bcast:0.0.0.0 Mast:255.255.0.0  ;새로운 IP대역이 할당됨   
+### 2.5 네트워크의 subnet, gateway, IP 할당범위 임의 할당  
+    * docker network create --driver=bridge --subnet=172.72.0.0/16 \  
+        --ip-range=172.72.0.0/24 --gateway=172.72.0.1 my_custom_network  
+### 2.6 호스트 네트워크 설정 : 호스트 네트워크를 그대로 사용하기 위함   
+    * docker run -it --name network_host --net host ubuntu:16.04  
+    root@60f13cc434:~# ifconfig  ;호스트 네트워크와 동일함  
+    => 컨테이너 내부의 애플리케이션을 별도의 포트 포워딩 없이 바로 서비스할 수 있다.  
+### 2.7 컨테이너 네트워크 : 컨테이너 간에 네트워크 환경(IP, MAC) 공유   
+    * docker run -it -d --name network_container1 ubuntu:16.04  
+    * docker run -it -d --name network_container2 \  
+        --net container:network_container1 ubuntu:16.04  
+    => network_container1과 network_container2가 네트워크 환경 공유  
+    * docker exec network_container1(또는 network_container1) ifconfig  
+### 2.8 하나의 컨테이너에서 동시에 여러 컨테이너 연결하기( 브리지 네트워크와 --net-alias 이용)  
+    * docker network create --driver bridge mybridge     
+    * docker run -it -d --name network_alias_container1 \   
+        --net mybridge --net-alias alicek106 ubuntu:16.04  
+    * docker run -it -d --name network_alias_container2 \   
+        --net mybridge --net-alias alicek106 ubuntu:16.04  
+    * docker run -it -d --name network_alias_container3 \   
+        --net mybridge --net-alias alicek106 ubuntu:16.04  
+    * docker inspect network_alias_container1(2 또는 3) | grep IPAddress \  
+        "SecondaryIPAddress": null, "IPAddress": "", "IPAddress": "172.18.0.3",  ;IP 할당은 RR방식  
+    * docker run -it --name network_alias_ping --net mybridge ubuntu:16.04  ;별도의 컨테이너 생성  
+    root@60f13cc434:~# ping -c 1 alicek106  ;ping을 날려본다.  
+    => 컨테이너 3개의 IP로 각각 ping이 전송되는 것을 확인할 수 있다.  
