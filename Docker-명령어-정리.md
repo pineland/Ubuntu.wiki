@@ -48,7 +48,11 @@
     * docker network ls  
 ### 2.3 네트워크의 자세한 정보 확인  
     * docker network inspect <driver_name>  ;subnet, gateweay, bridge 정보 등 확인  
-### 2.4 브리지 네트워크 생성
+### 2.4 브리지 네트워크 생성  
+    ※ 브리지 네트워크 : 컨테이너의 가상 네트워크 인터페이스(veth..)와 호스트 컴퓨터의 네트워크 인터페이스(eth..)를 이어주는 역할  
     * docker network create --driver bridge mybridge  
-    * docker run -it --name mynetwork_container --net mybridge \
-        ubuntu:16.04  ;위에서 생성한 mybridge 사용  
+    * docker run -it --name mynetwork_container --net mybridge \  
+        ubuntu:16.04  ;위에서 생성한 mybridge를 통하여 네트워크 연결  
+    root@60f13cc434:~# ifconfig  
+    eth0    Link encap:Ethernet HWaddr 02:42:ac:12:00:00:02  
+            inet addr:**172.18.0.2** Bcast:0.0.0.0 Mast:255.255.0.0  ;새로운 IP대역이 할당됨   
