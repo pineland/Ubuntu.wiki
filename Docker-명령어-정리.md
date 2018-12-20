@@ -121,6 +121,7 @@
 
 ## 4. 그래픽 포워딩(X11 Forwarding)   
 ### 4.1 docker를 이용한 ROS의 rqt 시현하기  
+  ※ 참조 : http://wiki.ros.org/docker/Tutorials/GUI  
     $ docker run -it --user=root(또는 $USER) --env="DISPLAY" \  
         --volume="/etc/group:/etc/group:ro" \  
         --volume="/etc/passwd:/etc/passwd:ro" \  
