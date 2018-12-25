@@ -7,6 +7,7 @@
     2.1 docker image를 가져온다.  
         > docker search tensorflow  
         > docker pull tensorflow/tensorflow  
+            * included libraries : numpy, matplotlib, Scipypandas, tensorflow, jupyter notebook  
   
     2.2 docker를 통한 jupyter notebook server를 띄운다.   
         > docker run -it -p 8888:8888 -v /home/pineland/jupyter:/jupyter tensorflow/tensorflow:latest /bin/bash  
@@ -21,13 +22,12 @@
         $root@aee64b31fab3:/# tensorboard --logdir=./log  
   
   
-### 3. 강화학습 이용  
-    * 참고사이트 : https://github.com/jaimeps/docker-rl-gym  
-    3.1 docker image를 가져온다.  
-        > docker pull jaimeps/rl-gym  
+### 3. 강화학습  
+    3.1 필요한 라이브러리 설치
+        $root@aee64b31fab3:/# pip install keras keras-rl gym ipywidgets h5py  
             - Includes:  
                 * Basics: NumPy, Pandas, Scipy, Jupyter, Matplotlib  
                 * Deep Learning: TensorFlow, Keras  
-                * Reinforcement Learning:Keras-RL, baselines, TensorForce  
-                * Environments:AI Gym   
+                * Reinforcement Learning: Keras-RL 
+                * Environments: AI Gym   
                 * Others: ipywidgets, h5py  
