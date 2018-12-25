@@ -22,9 +22,7 @@
     $ docker run <container_name> --link 컨테이너명(A):컨테이너명(B)  
 ### 1.6 컨테이너에 들어가지 않고 특정 명령어 실행하기  
     $ docker exec <container_name> ping -c webserver  
-### 1.7 컨테이너에 들어가지 않고 특정 명령어 실행하기  
-    $ docker exec <container_name> ls  
-### 1.8 호스트 볼륨 공유(디렉토리 단위, 파일 단위)
+### 1.7 호스트 볼륨 공유(디렉토리 단위, 파일 단위)
     $ docker exec -v $(pwd)/dock_dir/:/root -v /usr/abc.txt:/usr/abc.txt --name container1 ubuntu:16.04   
     $ docker run -it --name container2 --volumes-from container1 ubuntu:16.04 && \  
         docker run -it --name container3 --volumes-from container1 ubuntu:16.04  
@@ -37,14 +35,14 @@
     root@60f13cc434:~# cat /root/volume
         hello, volume!  
     $ docker inspect --type volume myvolume  ;myvolume의 물리적인 저장위치 등 상세정보 확인  
-### 1.9 컨테이너를 중단하지 않고 빠져나오기 : ctrl + P, Q  
+### 1.8 컨테이너를 중단하지 않고 빠져나오기 : ctrl + P, Q  
     $ docker attach <container_name>  ;컨테이너에 다시 들어가기       
-### 1.10 컨테이너 동작 중단  
+### 1.9 컨테이너 동작 중단  
     $ docker stop <container_name>  
     $ docker stop $(docker ps -a -q)  ;모든 컨테이너 중단   
-### 1.11 중단된 컨테이너 (재)시작  
+### 1.10 중단된 컨테이너 (재)시작  
     $ docker start <container_name>  또는 docker restart <container_name>  
-### 1.12 컨테이너 삭제  
+### 1.11 컨테이너 삭제  
     $ docker rm <container_name> 또는 강제 삭제의 경우 -f 옵션 추가   
     $ docker rm $(docker ps -a -q)  ;모든 컨테이너 삭제  
   
