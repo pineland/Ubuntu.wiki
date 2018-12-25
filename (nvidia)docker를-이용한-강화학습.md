@@ -28,13 +28,13 @@
     (option) 필요시, 재시작한다.  
   
     2.4. jupyter notebook을 실행시킨다.  
-        > jupyter notebook --allow-root  
+        $root@aee64b31fab3:/# jupyter notebook --allow-root  
             http://127.0.0.0:8888/?token=~~~~~~~  
             - 실행된 명령어 아래에 토큰값이 뜬다. 토큰값은 최초에만 입력하면 된다.  
   
 ### 3. 강화학습  
     3.1 필요한 라이브러리 설치
-        (jupyter notebook 상에서) !pip install keras keras-rl gym ipywidgets h5py  
+        $root@aee64b31fab3:/# !pip install keras keras-rl gym ipywidgets h5py  
             - Includes:  
                 * Basics: NumPy, Pandas, Scipy, Jupyter, Matplotlib  
                 * Deep Learning: TensorFlow, Keras  
