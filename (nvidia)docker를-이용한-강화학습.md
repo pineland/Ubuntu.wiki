@@ -35,6 +35,7 @@
 ### 3. 강화학습  
     3.1 필요한 라이브러리 설치
         $root@aee64b31fab3:/# pip install keras keras-rl gym ipywidgets h5py  
+        <- jupyter notebook 상에서 '!'를 붙여서 실행 가능  
             - Includes:  
                 * Basics: NumPy, Pandas, Scipy, Jupyter, Matplotlib  
                 * Deep Learning: TensorFlow, Keras  
