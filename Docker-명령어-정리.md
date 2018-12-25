@@ -36,7 +36,8 @@
         hello, volume!  
     $ docker inspect --type volume myvolume  ;myvolume의 물리적인 저장위치 등 상세정보 확인  
 ### 1.8 컨테이너를 중단하지 않고 빠져나오기 : ctrl + P, Q  
-    $ docker attach <container_name>  ;컨테이너에 다시 들어가기       
+    $ docker attach <container_name>  ;컨테이너에 다시 들어가기    
+    * 컨테이너를 중단하고 빠져나오기 : exit    
 ### 1.9 컨테이너 동작 중단  
     $ docker stop <container_name>  
     $ docker stop $(docker ps -a -q)  ;모든 컨테이너 중단   
