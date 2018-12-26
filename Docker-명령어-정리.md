@@ -129,6 +129,4 @@ $ docker run -it --user=root(또는 $USER) --env="DISPLAY" \
     --volume="/etc/sudoers.d:/etc/sudoers.d:ro" \    
     --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" \    
     osrf/ros:indigo-desktop-full rqt  
-또는     
-$ docker run -it --rm --name ros_1 --user=root --env="DISPLAY" --volume="/etc/group:/etc/group:ro" --volume="/etc/passwd:/etc/passwd:ro" --volume="/etc/shadow:/etc/shadow:ro" --volume="/etc/sudoers.d:/etc/sudoers.d:ro" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" ros /bin/bash  
 ```    
