@@ -1,5 +1,9 @@
 ## 0. 도커 서비스 관리   
-### 0.1 서비스 시작/중지  
+### 0.1 docker 설치  
+    $ sudo apt-get install docker.io  
+### 0.2 docker 권한 설정  
+    $ sudo usermod -a -G docker $(whoami)  
+### 0.3 서비스 시작/중지  
     $ service docker start(또는 stop)  
   
 ***
