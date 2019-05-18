@@ -223,11 +223,22 @@ __double underscores__
 ~~cancelline~~
 
 ## 2.8. 이미지
-```
-![Alt text](/path/to/img.jpg)
-![Alt text](/path/to/img.jpg "Optional title")
-```
-![석촌호수 러버덕](http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0)
-![석촌호수 러버덕](http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0 "RubberDuck")
-
-사이즈 조절 기능은 없기 때문에 ```<img width="" height=""></img>```를 이용한다.
+기본적으로 post의 body 내용을 관리하는 layout.css 파일에서 이미지의 크기나 정렬 등이 미리 설정되어 있다면 크기나 정렬 등이 바뀌지 않는다.  
+  
+업로드 할 때는 ```![Title](/path/to/img.jpg)```  
+커서가 그림 위에 올라갔을 때의 이름을 추가할 때는 ```![Title](/path/to/img.jpg "Optional title")```
+![석촌호수 러버덕](http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0)  
+![석촌호수 러버덕](http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0 "RubberDuck")  
+  
+![석촌호수 러버덕](http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0){: width="100" height="100"}  
+  
+사이즈 조절은 ```<img src="url" width="" height="">```를 이용한다.  
+<img src="http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0" width="400" height="250">  
+  
+크기를 비율로 할 때는 ```<img src="url" width="??%" height="??%">```  
+<img src="http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0" width="70%" height="70%">  
+  
+이미지를 중앙으로 배채하고자 할 때는 ```<center><img src="url" width="??%" height="??%"></center>```
+<center><img src="http://cfile6.uf.tistory.com/image/2426E646543C9B4532C7B0" width="30%" height="30%"></center>   
+  
+left, right 태그를 사용하여 왼쪽이나 오른쪽으로 정렬할 수 있다.
