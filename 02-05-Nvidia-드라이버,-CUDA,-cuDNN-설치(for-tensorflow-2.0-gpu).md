@@ -13,7 +13,8 @@
     sudo apt-get install --no-install-recommends nvidia-driver-430
 
 ***
-Reboot. Check that GPUs are visible using the command: nvidia-smi
+Reboot. Check that GPUs are visible using the command: `nvidia-smi`  
+위와 같이 설치하면, Nvidia graphic-driver 440, CUDA 10.2가 설치되었음을 확인할 수 있다.
 ***
 
 # 3. Install development and runtime libraries (~4GB)
