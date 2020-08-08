@@ -17,7 +17,7 @@ Reboot. Check that GPUs are visible using the command: nvidia-smi
 ***
 
 # 3. Install development and runtime libraries (~4GB)
-sudo apt-get install --no-install-recommends \
+    sudo apt-get install --no-install-recommends \
     cuda-10-1 \
     libcudnn7=7.6.4.38-1+cuda10.1  \
     libcudnn7-dev=7.6.4.38-1+cuda10.1
